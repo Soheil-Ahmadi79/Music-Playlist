@@ -1,0 +1,95 @@
+body {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to right, rgb(0, 0, 0), rgba(59, 51, 0, 0.755)) rgba(0, 0, 0, 0.958) top / cover no-repeat;
+    overflow-x: hidden;
+}
+
+section {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Video Box */
+.videoBox {
+    margin-top: 2rem;
+    border-radius: 2rem;
+    overflow: hidden;
+    outline: 0.2rem solid rgba(169, 169, 169, 0.652);
+    outline-offset: 0.3rem;
+    width: 40%;
+    height: 23rem;
+    position: relative;
+
+}
+
+.videoBox video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.videoBox button {
+    position: absolute;
+    left: 0;
+    right: 0;
+    margin: auto;
+    width: 16rem;
+    border-radius: 0.5rem;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+    box-shadow: 0 0 1rem black inset;
+    bottom: 2rem;
+    border: none;
+}
+
+
+/* Music Box */
+.musicBox {
+    margin-top: 2rem;
+    display: flex;
+    gap: 5rem;
+}
+
+.musicItem {
+    align-items: center;
+    box-shadow: 0 0 1rem rgba(195, 195, 195, 0.537) inset;
+    border-radius: 1rem;
+    padding: 0 1rem 1rem 1rem;
+}
+
+.musicItem img {
+    width: 5rem;
+    height: 5rem;
+    border-radius: 100%;
+    object-fit: cover;
+    box-shadow: 0 0 1rem rgba(129, 129, 129, 0.348);
+}
+
+.musicItem h3 {
+    color: white;
+    font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+    body {
+        height: auto;
+        padding-bottom: 1rem;
+    }
+
+    .videoBox {
+        width: 80%;
+        height: 15rem;
+    }
+
+
+    .musicBox {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .mt-0{
+        margin-top: 1rem;
+    }
+}
