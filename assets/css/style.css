@@ -1,8 +1,10 @@
 body {
     width: 100%;
-    height: 100vh;
+    height: auto;
+    padding-bottom: 1rem;
     background: linear-gradient(to right, rgb(0, 0, 0), rgba(59, 51, 0, 0.755)) rgba(0, 0, 0, 0.958) top / cover no-repeat;
     overflow-x: hidden;
+    font-family: 'Courier New', Courier, monospace
 }
 
 section {
@@ -36,13 +38,15 @@ section {
     left: 0;
     right: 0;
     margin: auto;
-    width: 16rem;
+    width: 18rem;
     border-radius: 0.5rem;
     padding: 1rem 2rem;
     font-size: 1rem;
     box-shadow: 0 0 1rem black inset;
     bottom: 2rem;
     border: none;
+    font-family: inherit;
+
 }
 
 
@@ -50,11 +54,13 @@ section {
 .musicBox {
     margin-top: 2rem;
     display: flex;
-    gap: 5rem;
+    gap: 2rem;
+    width: 80%;
 }
 
 .musicItem {
-    align-items: center;
+    text-align: center;
+    width: 80%;
     box-shadow: 0 0 1rem rgba(195, 195, 195, 0.537) inset;
     border-radius: 1rem;
     padding: 0 1rem 1rem 1rem;
@@ -84,12 +90,29 @@ section {
         height: 15rem;
     }
 
+    .videoBox button {
+        width: 12rem;
+
+    }
 
     .musicBox {
         flex-direction: column;
+        align-items: center;
         gap: 1rem;
+
     }
-    .mt-0{
+
+    .musicItem {
+        text-align: center;
+        padding: 0 auto;
+
+    }
+
+    audio {
+        width: 100%;
+    }
+
+    .mt-0 {
         margin-top: 1rem;
     }
 }
